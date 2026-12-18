@@ -8,7 +8,7 @@ The developer website for all apps, served by GitHub Pages at https://pirang-125
 |---|---|
 | `index.html` | The apps page: one section per app, with its privacy policy and support links |
 | `images/` | App icons shown on the page |
-| `app-ads.txt` | AdMob's list of who may sell ads in your apps. One file covers every app on the AdMob account. Added once the AdMob publisher ID exists |
+| `app-ads.txt` | AdMob's list of who may sell ads in your apps. One file covers every app on the AdMob account (publisher `pub-6753547259209168`) |
 | `.nojekyll` | Serves files exactly as they are, including the `.well-known/` folder Android and iOS read for app links |
 
 Project 2027's privacy policy is served from its own repository at https://pirang-1256.github.io/Project-2027/privacy.html, the same file the app shows in Settings.
