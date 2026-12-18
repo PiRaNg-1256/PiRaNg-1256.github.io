@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps · Project 2027</title>
+<meta name="description" content="Project 2027 turns self-improvement into a daily quest: real objectives, a reset countdown, levels and ranks. No account; everything stays on your phone.">
+<meta name="theme-color" content="#0c0b0d">
+<link rel="icon" href="favicon.png" type="image/png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: #0c0b0d; color: #f4eee4; font: 400 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 64px 24px; }
+  .kicker { margin: 0 0 8px; font: 500 13px/20px ui-monospace, "SF Mono", Menlo, monospace; color: #8b8174; }
+  h1 { margin: 0 0 40px; font: 600 36px/1.15 Georgia, serif; letter-spacing: 0.01em; }
+  .app { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: start; padding: 28px; border-radius: 16px; background: #151317; border: 1px solid rgba(255, 236, 205, 0.08); }
+  .app img { width: 120px; height: 120px; border-radius: 26px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(240, 185, 74, 0.25); }
+  .app h2 { margin: 0 0 4px; font: 600 26px/1.2 Georgia, serif; }
+  .tag { margin: 0 0 16px; color: #ffd98a; }
+  .app ul { margin: 0 0 20px; padding-left: 20px; color: #bfb5a6; }
+  .app li { margin: 4px 0; }
+  .status { display: inline-block; margin: 0 0 20px; padding: 2px 10px; border-radius: 6px; font: 500 13px/22px ui-monospace, "SF Mono", Menlo, monospace; color: #bfb5a6; background: #1e1b20; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; }
+  a { color: #f0b94a; text-underline-offset: 3px; }
+  footer { margin-top: 48px; color: #8b8174; font-size: 14px; }
+  @media (max-width: 560px) {
+    main { padding: 40px 20px; }
+    h1 { font-size: 30px; margin-bottom: 28px; }
+    .app { grid-template-columns: 1fr; gap: 20px; padding: 24px; }
+    .app img { width: 96px; height: 96px; border-radius: 22px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Apps</p>
+  <h1>Built to keep your data on your phone</h1>
+
+  <section class="app" aria-labelledby="p2027">
+    <img src="images/project-2027.png" alt="Project 2027 app icon">
+    <div>
+      <h2 id="p2027">Project 2027</h2>
+      <p class="tag">Your life, run like a game. The System issues the quests; you do them in the real world.</p>
+      <ul>
+        <li>A daily quest built from your goals: training, nutrition, study, exam preparation, craft, faith or philosophy</li>
+        <li>Levels, ranks from E to S, monthly seasons, long arcs and random boxes</li>
+        <li>No account and no server: everything stays on your device</li>
+      </ul>
+      <p class="status">Coming soon to Google Play</p>
+      <p class="links">
+        <a href="https://pirang-1256.github.io/Project-2027/privacy.html">Privacy policy</a>
+        <a href="mailto:kamicodex@gmail.com">Support</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>Contact: <a href="mailto:kamicodex@gmail.com">kamicodex@gmail.com</a></footer>
+</main>
+</body>
+</html>
